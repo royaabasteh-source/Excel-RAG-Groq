@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pandas
+openpyxl
+xlrd
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+faiss-cpu
+sentence-transformers
+python-multipart
+python-dotenv
+pydantic
